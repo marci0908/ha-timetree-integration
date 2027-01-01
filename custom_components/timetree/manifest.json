@@ -1,0 +1,12 @@
+{
+  "domain": "timetree",
+  "name": "TimeTree",
+  "codeowners": ["@marci0908"],
+  "config_flow": true,
+  "documentation": "https://github.com/marci0908/ha-timetree-integration",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/marci0908/ha-timetree-integration/issues",
+  "requirements": ["python-dateutil>=2.9.0"],
+  "version": "0.1.0"
+}

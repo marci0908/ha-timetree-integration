@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Melde dich mit E-Mail-Adresse und Passwort deines TimeTree-Kontos an. Wer sich bisher nur über Google, Apple oder Facebook anmeldet, muss in TimeTree zuerst ein Passwort festlegen.",
+        "data": { "email": "E-Mail", "password": "Passwort" },
+        "data_description": {
+          "email": "Die in TimeTree hinterlegte E-Mail-Adresse.",
+          "password": "Wird in Home Assistant gespeichert und nur an TimeTree gesendet."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Erneut bei TimeTree anmelden",
+        "description": "TimeTree hat das gespeicherte Passwort für {email} abgelehnt.",
+        "data": { "password": "Passwort" },
+        "data_description": { "password": "Das aktuelle TimeTree-Passwort." }
+      }
+    },
+    "error": {
+      "cannot_connect": "TimeTree ist nicht erreichbar oder hat unerwartet geantwortet. Einzelheiten stehen im Protokoll.",
+      "invalid_auth": "E-Mail-Adresse oder Passwort ist falsch.",
+      "rate_limited": "TimeTree begrenzt gerade Anmeldungen. Versuche es in ein paar Minuten noch einmal."
+    },
+    "abort": {
+      "already_configured": "Dieses TimeTree-Konto ist bereits eingerichtet.",
+      "reauth_successful": "Die Anmeldung bei TimeTree war erfolgreich."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": { "scan_interval_minutes": "Abfrageintervall" },
+        "data_description": {
+          "scan_interval_minutes": "Wie oft TimeTree nach Änderungen gefragt wird. Kurze Intervalle belasten TimeTree stärker und können dazu führen, dass das Konto eingeschränkt wird."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": { "message": "TimeTree hat E-Mail-Adresse oder Passwort abgelehnt." },
+    "rate_limited": { "message": "TimeTree begrenzt gerade Anfragen. Der nächste Versuch folgt später." },
+    "update_failed": { "message": "TimeTree konnte nicht gelesen werden: {error}" }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Sign in with the email address and password of your TimeTree account. Accounts that only use Google, Apple or Facebook sign-in need a password set in TimeTree first.",
+        "data": { "email": "Email", "password": "Password" },
+        "data_description": {
+          "email": "The email address registered in TimeTree.",
+          "password": "Stored in Home Assistant and sent only to TimeTree."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to TimeTree again",
+        "description": "TimeTree rejected the stored password for {email}.",
+        "data": { "password": "Password" },
+        "data_description": { "password": "The current TimeTree password." }
+      }
+    },
+    "error": {
+      "cannot_connect": "TimeTree could not be reached or sent an unexpected answer. Details are in the log.",
+      "invalid_auth": "Wrong email address or password.",
+      "rate_limited": "TimeTree is limiting sign-ins. Try again in a few minutes."
+    },
+    "abort": {
+      "already_configured": "This TimeTree account is already set up.",
+      "reauth_successful": "Signed in to TimeTree again."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": { "scan_interval_minutes": "Update interval" },
+        "data_description": {
+          "scan_interval_minutes": "How often to ask TimeTree for changes. Short intervals put more load on TimeTree and may get the account limited."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": { "message": "TimeTree rejected the email address or password." },
+    "rate_limited": { "message": "TimeTree is limiting requests. Trying again later." },
+    "update_failed": { "message": "Could not read TimeTree: {error}" }
+  }
+}
