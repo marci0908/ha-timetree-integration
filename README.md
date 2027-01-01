@@ -19,9 +19,17 @@ TimeTree bietet keine öffentliche Schnittstelle an. Diese Integration nutzt die
 
 Benötigt Home Assistant 2026.3 oder neuer.
 
+**Über den Marketplace (ab Home Assistant 2026.11, früher HACS):**
+
+1. **Einstellungen → Marketplace** öffnen und oben rechts einen Link hinzufügen.
+2. `https://github.com/marci0908/ha-timetree-integration` eintragen. Beim ersten Mal fragt Home Assistant nach einer Verbindung zu GitHub.
+3. TimeTree öffnen, installieren und Home Assistant neu starten, wenn es danach fragt.
+
+Neue Versionen erscheinen danach unter den Updates.
+
 **Von Hand:** Den Ordner `custom_components/timetree` nach `/config/custom_components/timetree` kopieren und Home Assistant neu starten.
 
-**Über den Marketplace (früher HACS):** Die Adresse dieses Repositorys als eigenes Repository hinzufügen, TimeTree installieren und Home Assistant neu starten. Das geht nur, wenn das Repository öffentlich ist.
+**Umstieg von der Installation von Hand:** Einfach wie oben über den Marketplace installieren. Der vorhandene Ordner wird ersetzt. Die Integration dabei nicht löschen, dann bleiben Konto und Kalender eingerichtet.
 
 ## Einrichtung
 
